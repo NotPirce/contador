@@ -1,7 +1,9 @@
 import { EventData, Frame, Observable } from "@nativescript/core";
 
+
+
 class Contador extends Observable {
-  private _contador = 0;
+  private _contador: number = 0;
 
   constructor() {
     super();
@@ -12,8 +14,6 @@ class Contador extends Observable {
     this._contador++;
     this.set("contador", this._contador);
   }
-
-  
 
   volver() {
     Frame.topmost().goBack();
